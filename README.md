@@ -21,4 +21,6 @@ macOS 13 ou plus.
 
 La voix IA utilise le modèle Supertonic 2, téléchargé au premier usage. [Sa licence](https://huggingface.co/Supertone/supertonic-2/blob/main/LICENSE) interdit certains usages, comme tromper ou usurper l'identité de quelqu'un. En utilisant cette fonction, tu t'engages à les respecter.
 
-Les licences des composants sont dans l'application, à l'adresse `/licences.txt`.
+## Licences
+
+Les licences des composants livrés avec Kalque sont dans [licences.txt](licences.txt).
