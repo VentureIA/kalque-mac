@@ -1,5 +1,9 @@
 Kalque contient ces composants libres. Leur licence complète suit.
 
+Deux modèles d'image de Google MediaPipe sont livrés avec Kalque, sous licence Apache 2.0 :
+selfie_segmenter.tflite (flou d'arrière-plan) et blaze_face_short_range.tflite (suivi du visage).
+Le texte de cette licence est plus bas, avec @mediapipe/tasks-vision.
+
 ==============================================================================
 react 19.3.1  (MIT)
 ==============================================================================
